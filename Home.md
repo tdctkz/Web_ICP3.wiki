@@ -10,4 +10,11 @@ I have to build rock-paper-scissors game using javascript with UI. First I have 
 
 [RPS.css](https://github.com/tdctkz/Web_ICP3/blob/main/sources/RPS/RPS.css) file is used to style the webpage like aligning the images of rock, paper and scissors.
 
-In [RPS.js](https://github.com/tdctkz/Web_ICP3/blob/main/sources/RPS/RPS.js) file we have used random number generator function and based on the number generated i have categorized them: If the number is less than 1 then the computer choice will be "rock", if the number is between 1 and 2 then the computer choice will be "paper" else the computer choice will be "scissor". Then i have compared our choice which can be obtained by using getElementById function with the computer choice based on which the result will be displayed like whether we win,lose or a draw. 
+In [RPS.js](https://github.com/tdctkz/Web_ICP3/blob/main/sources/RPS/RPS.js) file we have used random number generator function and based on the number generated I have categorized them: If the number is less than 1 then the computer choice will be "rock", if the number is between 1 and 2 then the computer choice will be "paper" else the computer choice will be "scissor". Then I have compared our choice which can be obtained by using getElementById function with the computer choice based on which the result will be displayed like whether I win, lose or a draw. 
+
+Source code
+[Html](https://github.com/tdctkz/Web_ICP3/blob/main/sources/RPS/index.html)
+[CSS](https://github.com/tdctkz/Web_ICP3/blob/main/sources/RPS/RPS.css)
+[Javascript](https://github.com/tdctkz/Web_ICP3/blob/main/sources/RPS/RPS.js)
+Output
+
