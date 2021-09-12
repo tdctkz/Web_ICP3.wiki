@@ -34,7 +34,7 @@ Output
 
 ### 2. RWD Task
 
-I have created a responsive web page [RWD.html](https://github.com/tdctkz/Web_ICP3/blob/main/sources/RWD%20Task/input/input.html) using bootstrap and below is how the output looks like.
+I have created a responsive web page [RWD.html](https://github.com/tdctkz/Web_ICP3/blob/main/sources/RWD%20Task/input/input.html) using bootstrap and below is how the **output** looks like.
 
 ![](https://github.com/tdctkz/Web_ICP3/blob/main/documents/RWD_output.png)
 
@@ -44,6 +44,9 @@ The page is responsive, when I increase or decrease the screen size the contents
 ![](https://github.com/tdctkz/Web_ICP3/blob/main/documents/RWD_output2.png)
 ![](https://github.com/tdctkz/Web_ICP3/blob/main/documents/RWD_output3.png)
 
+### Summary and Lessons Learned
+
+ICP 3 covered the basics of java script and boot strap. While the class did mention a few possible bits of code you can use. This ICP provided a great opportunity to combine all the elements of what you have learned so far to create a simple and appealing webpage. Bootstrap in particular can be very useful, however, it was not super intuitive for me to use and the resources listed above provided much more support.
 
 
 
