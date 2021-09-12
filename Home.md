@@ -7,3 +7,5 @@
 ### 1. Rock-Paper-Scissors
 
 I have to build rock-paper-scissors game using javascript with UI. First I have created [RPS.html](https://github.com/tdctkz/Web_ICP3/blob/main/sources/RPS/index.html) file that consists the images that to be displayed on the web page and also it has the reference to the stylesheet and javascript.
+[https://github.com/tdctkz/Web_ICP3/blob/main/sources/RPS/RPS.css](RPS.css) file is used to style the webpae like aligning the images of rock, paper and scissors.
+In [https://github.com/tdctkz/Web_ICP3/blob/main/sources/RPS/RPS.js](RPS.js) file we have used random number generator function and based on the number generated i have categorized them: If the number is less than 1 then the computer choice will be "rock", if the number is between 1 and 2 then the computer choice will be "paper" else the computer choice will be "scissor". Then i have compared our choice which can be obtained by using getElementById function with the computer choice based on which the result will be displayed like whether we win,lose or a draw. 
