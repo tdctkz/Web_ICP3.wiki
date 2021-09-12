@@ -22,3 +22,10 @@ Source code
 
 Output
 
+![](https://github.com/tdctkz/Web_ICP3/blob/main/documents/RPS_output.png)
+![](https://github.com/tdctkz/Web_ICP3/blob/main/documents/RPS_output1.png)
+![](https://github.com/tdctkz/Web_ICP3/blob/main/documents/RPS_output2.png)
+![](https://github.com/tdctkz/Web_ICP3/blob/main/documents/RPS_output3.png)
+
+
+
