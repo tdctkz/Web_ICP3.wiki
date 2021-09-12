@@ -36,11 +36,14 @@ Output
 
 I have created a responsive web page [RWD.html](https://github.com/tdctkz/Web_ICP3/blob/main/sources/RWD%20Task/input/input.html) using bootstrap and below is how the output looks like.
 
-
+![](https://github.com/tdctkz/Web_ICP3/blob/main/documents/RWD_output.png)
 
 The page is responsive, when I increase or decrease the screen size the contents of the page adjusts automatically.
 
-I have updated the images in place of place holder images and updated my name and profession on the web page.
+![](https://github.com/tdctkz/Web_ICP3/blob/main/documents/RWD_output1.png)
+![](https://github.com/tdctkz/Web_ICP3/blob/main/documents/RWD_output2.png)
+![](https://github.com/tdctkz/Web_ICP3/blob/main/documents/RWD_output3.png)
 
-I have added 3 images with their respective GitHub Links as a part of the Responsive web page.
+
+
 
