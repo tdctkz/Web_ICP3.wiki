@@ -2,7 +2,7 @@
 
 ***
 
-# Bootstrap and Java Script 
+## # Bootstrap and Java Script 
 
 ### 1. Rock-Paper-Scissors
 
