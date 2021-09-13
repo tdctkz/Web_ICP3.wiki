@@ -10,7 +10,7 @@
 
 ### 1. Rock-Paper-Scissors
 
-I have to build rock-paper-scissors game using javascript with UI. First I have created [RPS.html](https://github.com/tdctkz/Web_ICP3/blob/main/sources/RPS/index.html) file that consists the images that to be displayed on the web page and also it has the reference to the stylesheet and javascript.
+I have to build rock-paper-scissors game using javascript with UI. First I have created [RPS.html](https://github.com/tdctkz/Web_ICP3/blob/main/sources/RPS/RPS.html) file that consists the images that to be displayed on the web page and also it has the reference to the stylesheet and javascript.
 
 [RPS.css](https://github.com/tdctkz/Web_ICP3/blob/main/sources/RPS/RPS.css) file is used to style the webpage like aligning the images of rock, paper and scissors.
 
@@ -18,7 +18,7 @@ In [RPS.js](https://github.com/tdctkz/Web_ICP3/blob/main/sources/RPS/RPS.js) fil
 
 Source code
 
-[Html](https://github.com/tdctkz/Web_ICP3/blob/main/sources/RPS/index.html)
+[Html](https://github.com/tdctkz/Web_ICP3/blob/main/sources/RPS/RPS.html)
 
 [CSS](https://github.com/tdctkz/Web_ICP3/blob/main/sources/RPS/RPS.css)
 
