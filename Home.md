@@ -34,7 +34,7 @@ Output
 
 ### 2. RWD Task
 
-I have created a responsive web page source code in ->[RWD.html](https://github.com/tdctkz/Web_ICP3/blob/main/sources/RWD%20Task/input/input.html) using bootstrap and below is how the **output** looks like.
+I have created a responsive web page source code in ->[RWD.html](https://github.com/tdctkz/Web_ICP3/blob/main/sources/RWD%20Task/input/RWD.html) using bootstrap and below is how the **output** looks like.
 
 ![](https://github.com/tdctkz/Web_ICP3/blob/main/documents/RWD_output.png)
 
